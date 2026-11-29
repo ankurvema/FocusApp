@@ -3629,6 +3629,611 @@
           "saves": 1
         }
       ]
+    },
+    "2026-11-22": {
+      "window": "2026-11-22/2026-11-28",
+      "frames": [
+        {
+          "id": "SimpleCollage_1.png",
+          "users": 457,
+          "save_users": 234,
+          "saves": 540
+        },
+        {
+          "id": "SimpleCollage_2.png",
+          "users": 181,
+          "save_users": 98,
+          "saves": 213
+        },
+        {
+          "id": "SimpleCollage_8.png",
+          "users": 170,
+          "save_users": 82,
+          "saves": 283
+        },
+        {
+          "id": "SimpleCollage_6.png",
+          "users": 152,
+          "save_users": 50,
+          "saves": 76
+        },
+        {
+          "id": "SimpleCollage_138.jpg",
+          "users": 89,
+          "save_users": 30,
+          "saves": 45
+        },
+        {
+          "id": "SimpleCollage_23.png",
+          "users": 88,
+          "save_users": 41,
+          "saves": 122
+        },
+        {
+          "id": "ShapesCollageNo_2a.jpg",
+          "users": 73,
+          "save_users": 17,
+          "saves": 19
+        },
+        {
+          "id": "SimpleCollage_2a.jpg",
+          "users": 67,
+          "save_users": 14,
+          "saves": 26
+        },
+        {
+          "id": "AutumnCollageThumbs_3.jpeg",
+          "users": 64,
+          "save_users": 4,
+          "saves": 5
+        },
+        {
+          "id": "SimpleCollage_14.png",
+          "users": 62,
+          "save_users": 33,
+          "saves": 90
+        },
+        {
+          "id": "SimpleCollage_5.png",
+          "users": 62,
+          "save_users": 20,
+          "saves": 56
+        },
+        {
+          "id": "classicSquare_21_thumb.jpg",
+          "users": 62,
+          "save_users": 17,
+          "saves": 22
+        },
+        {
+          "id": "classicSquare_thumb_3.jpg",
+          "users": 59,
+          "save_users": 5,
+          "saves": 8
+        },
+        {
+          "id": "SimpleCollage_3.png",
+          "users": 58,
+          "save_users": 20,
+          "saves": 24
+        },
+        {
+          "id": "shape_collage_25.png",
+          "users": 58,
+          "save_users": 18,
+          "saves": 22
+        },
+        {
+          "id": "halloween_6_thumb.jpeg",
+          "users": 58,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "SimpleCollage_135.jpg",
+          "users": 57,
+          "save_users": 19,
+          "saves": 36
+        },
+        {
+          "id": "SimpleCollage_136.jpg",
+          "users": 54,
+          "save_users": 17,
+          "saves": 25
+        },
+        {
+          "id": "SimpleCollage_35.png",
+          "users": 52,
+          "save_users": 25,
+          "saves": 130
+        },
+        {
+          "id": "FilmFrame_1_Thumb.jpg",
+          "users": 51,
+          "save_users": 6,
+          "saves": 7
+        },
+        {
+          "id": "ReferenceCollage_130",
+          "users": 51,
+          "save_users": 1,
+          "saves": 2
+        },
+        {
+          "id": "AutumnCollageThumbs_2.jpeg",
+          "users": 49,
+          "save_users": 11,
+          "saves": 19
+        },
+        {
+          "id": "SimpleCollage_3a.jpg",
+          "users": 40,
+          "save_users": 15,
+          "saves": 17
+        },
+        {
+          "id": "AutumnCollageThumbs_6.jpeg",
+          "users": 37,
+          "save_users": 5,
+          "saves": 8
+        },
+        {
+          "id": "AutumnCollageThumbs_5.jpeg",
+          "users": 36,
+          "save_users": 2,
+          "saves": 3
+        },
+        {
+          "id": "SimpleCollage_4.png",
+          "users": 34,
+          "save_users": 9,
+          "saves": 10
+        },
+        {
+          "id": "AutumnCollageThumbs_7.jpeg",
+          "users": 34,
+          "save_users": 8,
+          "saves": 9
+        },
+        {
+          "id": "classicSquare_thumb_5.jpg",
+          "users": 32,
+          "save_users": 12,
+          "saves": 16
+        },
+        {
+          "id": "SimpleCollage_130.png",
+          "users": 32,
+          "save_users": 11,
+          "saves": 20
+        },
+        {
+          "id": "AutumnCollageThumbs_4.jpeg",
+          "users": 32,
+          "save_users": 7,
+          "saves": 11
+        },
+        {
+          "id": "AutumnCollageThumbs_1.jpeg",
+          "users": 32,
+          "save_users": 6,
+          "saves": 14
+        },
+        {
+          "id": "classicSquare_thumb_2.jpg",
+          "users": 31,
+          "save_users": 13,
+          "saves": 23
+        },
+        {
+          "id": "classicSquare_thumb_4.jpg",
+          "users": 29,
+          "save_users": 8,
+          "saves": 8
+        },
+        {
+          "id": "AutumnCollageThumbs_8.jpeg",
+          "users": 29,
+          "save_users": 4,
+          "saves": 5
+        },
+        {
+          "id": "SimpleCollage_21.png",
+          "users": 28,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "SimpleCollage_7.png",
+          "users": 26,
+          "save_users": 10,
+          "saves": 33
+        },
+        {
+          "id": "SimpleCollage_20a.jpg",
+          "users": 24,
+          "save_users": 9,
+          "saves": 12
+        },
+        {
+          "id": "SimpleCollage_68.jpg",
+          "users": 23,
+          "save_users": 2,
+          "saves": 5
+        },
+        {
+          "id": "SimpleCollage_37.png",
+          "users": 23,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "SimpleCollage_20.png",
+          "users": 22,
+          "save_users": 8,
+          "saves": 9
+        },
+        {
+          "id": "SimpleCollage_55.png",
+          "users": 22,
+          "save_users": 8,
+          "saves": 12
+        },
+        {
+          "id": "SimpleCollage_133.png",
+          "users": 22,
+          "save_users": 5,
+          "saves": 9
+        },
+        {
+          "id": "halloween_18_thumb.jpeg",
+          "users": 22,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "SimpleCollage_129.png",
+          "users": 21,
+          "save_users": 9,
+          "saves": 19
+        },
+        {
+          "id": "SimpleCollage_19.png",
+          "users": 21,
+          "save_users": 5,
+          "saves": 6
+        },
+        {
+          "id": "ShapesCollageNo_1.png",
+          "users": 21,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "SimpleCollage_11.png",
+          "users": 21,
+          "save_users": 2,
+          "saves": 3
+        },
+        {
+          "id": "SimpleCollage_46.png",
+          "users": 20,
+          "save_users": 10,
+          "saves": 13
+        },
+        {
+          "id": "classicSquare_thumb_11.jpg",
+          "users": 20,
+          "save_users": 4,
+          "saves": 4
+        },
+        {
+          "id": "ReferenceCollage_385",
+          "users": 20,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "SimpleCollage_141.jpg",
+          "users": 19,
+          "save_users": 7,
+          "saves": 7
+        },
+        {
+          "id": "classicSquare_thumb_1.jpg",
+          "users": 19,
+          "save_users": 4,
+          "saves": 4
+        },
+        {
+          "id": "AutumnCollageThumbs_10.jpeg",
+          "users": 19,
+          "save_users": 3,
+          "saves": 6
+        },
+        {
+          "id": "AutumnCollageThumbs_9.jpeg",
+          "users": 19,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "ReferenceCollage_68",
+          "users": 19,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "shape_collage_24.png",
+          "users": 18,
+          "save_users": 5,
+          "saves": 6
+        },
+        {
+          "id": "classicSquare_thumb_6.jpg",
+          "users": 18,
+          "save_users": 4,
+          "saves": 4
+        },
+        {
+          "id": "InstaStyleThumb_1.jpg",
+          "users": 18,
+          "save_users": 3,
+          "saves": 5
+        },
+        {
+          "id": "SimpleCollage_114.png",
+          "users": 17,
+          "save_users": 9,
+          "saves": 15
+        },
+        {
+          "id": "InstaStyleThumb_2.jpg",
+          "users": 17,
+          "save_users": 6,
+          "saves": 7
+        },
+        {
+          "id": "SimpleCollage_77.png",
+          "users": 17,
+          "save_users": 6,
+          "saves": 6
+        },
+        {
+          "id": "ReferenceCollage_167",
+          "users": 17,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "classicSquare_thumb_10.jpg",
+          "users": 16,
+          "save_users": 8,
+          "saves": 10
+        },
+        {
+          "id": "classicSquare_thumb_7.jpg",
+          "users": 16,
+          "save_users": 4,
+          "saves": 5
+        },
+        {
+          "id": "ReferenceCollage_52",
+          "users": 16,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "classicSquare_26_thumb.jpg",
+          "users": 16,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "SimpleCollage_51.png",
+          "users": 15,
+          "save_users": 4,
+          "saves": 4
+        },
+        {
+          "id": "FilmFrame_13_Thumb.jpg",
+          "users": 15,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "FilmFrame_20_Thumb.jpg",
+          "users": 15,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "circle_collage_19.png",
+          "users": 15,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "halloween_14_thumb.jpeg",
+          "users": 15,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "classicSquare_thumb_12.jpg",
+          "users": 14,
+          "save_users": 7,
+          "saves": 9
+        },
+        {
+          "id": "SimpleCollage_45.jpg",
+          "users": 14,
+          "save_users": 4,
+          "saves": 6
+        },
+        {
+          "id": "SimpleCollage_99.png",
+          "users": 14,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "classicSquare_27_thumb.jpg",
+          "users": 14,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "InstaStyleThumb_6.jpg",
+          "users": 14,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "ReferenceCollage_438",
+          "users": 14,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "ReferenceCollage_181",
+          "users": 14,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "SimpleCollage_134.png",
+          "users": 13,
+          "save_users": 4,
+          "saves": 8
+        },
+        {
+          "id": "SimpleCollage_52.png",
+          "users": 13,
+          "save_users": 3,
+          "saves": 9
+        },
+        {
+          "id": "shape_collage_23.png",
+          "users": 13,
+          "save_users": 3,
+          "saves": 6
+        },
+        {
+          "id": "ReferenceCollage_151",
+          "users": 13,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "ReferenceCollage_219",
+          "users": 13,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "ReferenceCollage_67",
+          "users": 13,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "StoryCollage_16_Thumb.jpg",
+          "users": 13,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "SimpleCollage_61.png",
+          "users": 12,
+          "save_users": 7,
+          "saves": 10
+        },
+        {
+          "id": "SimpleCollage_92.png",
+          "users": 12,
+          "save_users": 6,
+          "saves": 9
+        },
+        {
+          "id": "SimpleCollage_137.jpg",
+          "users": 12,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "StoryCollage_18_Thumb.jpg",
+          "users": 12,
+          "save_users": 2,
+          "saves": 3
+        },
+        {
+          "id": "SimpleCollage_125.png",
+          "users": 12,
+          "save_users": 1,
+          "saves": 2
+        },
+        {
+          "id": "SimpleCollage_132.png",
+          "users": 12,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "birthday_thumb_6.jpeg",
+          "users": 12,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "FancyCollage_11_Thumb.png",
+          "users": 12,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "FilmFrame_11_Thumb.jpg",
+          "users": 12,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "ShapesCollageNo_29.jpg",
+          "users": 12,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "StoryCollage_19_Thumb.jpg",
+          "users": 12,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "ReferenceCollage_110",
+          "users": 11,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "SimpleCollage.png",
+          "users": 11,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "SimpleCollage_16.png",
+          "users": 11,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "circle_15_thumb.jpg",
+          "users": 11,
+          "save_users": 3,
+          "saves": 4
+        }
+      ]
     }
   },
   "months": {
@@ -4004,20 +4609,20 @@
     ]
   },
   "current": {
-    "week": "2026-11-15",
+    "week": "2026-11-22",
     "trending": [
+      "SimpleCollage_23.png",
+      "AutumnCollageThumbs_2.jpeg",
+      "AutumnCollageThumbs_8.jpeg",
+      "SimpleCollage_6.png",
       "ReferenceCollage_130",
-      "SimpleCollage_55.png",
-      "AutumnCollageThumbs_5.jpeg",
-      "AutumnCollageThumbs_3.jpeg",
-      "SimpleCollage_136.jpg",
-      "AutumnCollageThumbs_6.jpeg",
-      "SimpleCollage_14.png",
-      "SimpleCollage_11.png",
-      "SimpleCollage_3.png",
-      "SimpleCollage_135.jpg",
-      "SimpleCollage_20a.jpg",
-      "AutumnCollageThumbs_2.jpeg"
+      "AutumnCollageThumbs_7.jpeg",
+      "AutumnCollageThumbs_1.jpeg",
+      "ShapesCollageNo_2a.jpg",
+      "AutumnCollageThumbs_10.jpeg",
+      "ReferenceCollage_68",
+      "AutumnCollageThumbs_4.jpeg",
+      "SimpleCollage_5.png"
     ],
     "last7": [
       "SimpleCollage_1.png",
@@ -4026,10 +4631,10 @@
       "SimpleCollage_6.png",
       "SimpleCollage_138.jpg",
       "SimpleCollage_23.png",
-      "SimpleCollage_2a.jpg",
       "ShapesCollageNo_2a.jpg",
+      "SimpleCollage_2a.jpg",
       "AutumnCollageThumbs_3.jpeg",
-      "SimpleCollage_5.png"
+      "SimpleCollage_14.png"
     ],
     "month": [
       "SimpleCollage_1.png",
@@ -4096,5 +4701,5 @@
       "FilmFrame_5_Thumb.jpg"
     ]
   },
-  "generated": "2026-11-28"
+  "generated": "2026-11-29"
 }
