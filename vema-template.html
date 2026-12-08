@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open an editable video template in VEMA for iPhone.">
+  <meta property="og:title" content="VEMA Video Templates">
+  <meta property="og:description" content="Make this edit with your own photos and clips.">
+  <title>VEMA Video Templates</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.5 system-ui, sans-serif;
+      color: #f3f5ff;
+      background: #121425;
+    }
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      margin: 0;
+    }
+    main {
+      box-sizing: border-box;
+      width: min(100%, 36rem);
+      padding: 2rem;
+    }
+    .brand {
+      margin: 0 0 1.5rem;
+      color: #bfc7ff;
+      font-weight: 800;
+      letter-spacing: .09em;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 10vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: -.045em;
+    }
+    .actions {
+      display: grid;
+      gap: .75rem;
+      margin: 1.5rem 0;
+    }
+    a {
+      padding: .8rem 1rem;
+      border: 1px solid #697393;
+      border-radius: .75rem;
+      color: inherit;
+      font-weight: 650;
+      text-align: center;
+      text-decoration: none;
+    }
+    a.primary {
+      color: #161a34;
+      background: #bfc7ff;
+      border-color: #bfc7ff;
+    }
+    [hidden] {
+      display: none;
+    }
+    .help {
+      font-size: .9rem;
+      color: #c8cde0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">VEMA</p>
+    <h1 id="template-name">Video templates</h1>
+    <p id="description">Make a video with your own photos and clips.</p>
+    <div class="actions">
+      <a class="primary" id="open-template" hidden>Open in VEMA</a>
+      <a href="https://apps.apple.com/app/id6476093095">VEMA on the App Store</a>
+    </div>
+    <p id="browser-help" class="help" hidden>If Instagram keeps you on this page, open it in Safari and tap Open in VEMA. Template links require an updated version of VEMA.</p>
+  </main>
+  <script type="application/json" id="template-catalog">
+{
+  "travel-beat-recap": "Travel Beat Recap",
+  "just-like-that-2026": "Just Like That · 2026",
+  "season-recap-2026": "2026 Season Recap",
+  "circuit-glow-photos": "Circuit Glow Photos",
+  "product-lock": "Product Lock",
+  "orbit-cuts": "Orbit Cuts",
+  "focus-study": "Focus Study",
+  "time-study": "Time Study",
+  "echo-trails": "Echo Trails",
+  "sideways-redline": "Sideways Redline",
+  "neon-night-run": "Neon Night Run",
+  "rose-drive": "Rose Drive",
+  "emerald-shift": "Emerald Shift",
+  "mountain-title-rise": "Mountain Title Rise",
+  "midnight-lyrics": "Midnight Lyrics",
+  "destination-strips": "Destination Strips",
+  "pile-swing": "Pile & Swing",
+  "left-right": "Left Right",
+  "goat-grid": "GOAT Grid",
+  "prism-cards": "Prism Cards",
+  "projector-pulse": "Projector Pulse",
+  "redline-remap": "Redline Speed Ramp",
+  "beat-speed-ramp": "Beat Ramp",
+  "calendar-recap": "Calendar Recap",
+  "car-cutout-zoom": "Car Cutout Zoom",
+  "double-exposure-lyrics": "Double Exposure Lyrics",
+  "velocity-edit": "Velocity Edit",
+  "speed-ramp": "Speed Ramp",
+  "beat-drop": "Music Beat Drop",
+  "chase-cam": "Chase Cam",
+  "handheld-diary": "Handheld Diary",
+  "fish-eye": "Fish Eye",
+  "photo-dump": "Photo Dump",
+  "year-recap": "Year Recap",
+  "day-in-my-life": "Day In My Life",
+  "vintage-cam": "Vintage Cam",
+  "vhs-tape": "VHS Tape",
+  "glitch-cuts": "Glitch Cuts",
+  "travel-diary": "Travel Diary",
+  "moving-postcards": "Moving Postcards",
+  "location-reveal": "Location Reveal",
+  "grid-montage": "Grid Montage",
+  "grid-flip": "Grid Flip",
+  "grid-edit": "Grid Edit",
+  "strip-collage": "Strip Collage",
+  "event-recap": "Event Recap",
+  "cinematic-short": "Cinematic Short",
+  "glow-up": "Glow Up",
+  "expectation-reality": "Expectation vs Reality",
+  "pov-hook": "POV Hook",
+  "top-5": "Top 5 Countdown",
+  "birthday": "Birthday Wishes",
+  "love-story": "Love Story",
+  "fit-check": "Fit Check",
+  "workout": "Workout Hype",
+  "recipe": "Recipe in 15s",
+  "product-drop": "Product Drop",
+  "flash-sale": "Flash Sale",
+  "memories": "Memories",
+  "zoom-slides": "Zoom Slides",
+  "holiday-cheer": "Holiday Cheer",
+  "pet-diaries": "Pet Diaries",
+  "vlog-intro": "Vlog Intro",
+  "quote-reel": "Quote Reel"
+}
+  </script>
+  <script>
+    const catalog = JSON.parse(document.getElementById("template-catalog").textContent);
+    const templateID = new URLSearchParams(location.search).get("template");
+
+    if (templateID && Object.hasOwn(catalog, templateID)) {
+      const templateName = catalog[templateID];
+      document.title = templateName + " · VEMA";
+      document.getElementById("template-name").textContent = templateName;
+      const openButton = document.getElementById("open-template");
+      openButton.href = "vema://template/" + encodeURIComponent(templateID);
+      openButton.hidden = false;
+      document.getElementById("browser-help").hidden = false;
+    } else if (templateID) {
+      document.getElementById("description").textContent = "This template is unavailable. Browse video templates in VEMA.";
+    }
+  </script>
+</body>
+</html>
