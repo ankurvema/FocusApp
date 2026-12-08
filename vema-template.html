@@ -3,162 +3,326 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Open an editable video template in VEMA for iPhone.">
-  <meta property="og:title" content="VEMA Video Templates">
-  <meta property="og:description" content="Make this edit with your own photos and clips.">
-  <title>VEMA Video Templates</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font: 100%/1.5 system-ui, sans-serif;
-      color: #f3f5ff;
-      background: #121425;
-    }
-    body {
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      margin: 0;
-    }
-    main {
-      box-sizing: border-box;
-      width: min(100%, 36rem);
-      padding: 2rem;
-    }
-    .brand {
-      margin: 0 0 1.5rem;
-      color: #bfc7ff;
-      font-weight: 800;
-      letter-spacing: .09em;
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(2.25rem, 10vw, 3.5rem);
-      line-height: 1.05;
-      letter-spacing: -.045em;
-    }
-    .actions {
-      display: grid;
-      gap: .75rem;
-      margin: 1.5rem 0;
-    }
-    a {
-      padding: .8rem 1rem;
-      border: 1px solid #697393;
-      border-radius: .75rem;
-      color: inherit;
-      font-weight: 650;
-      text-align: center;
-      text-decoration: none;
-    }
-    a.primary {
-      color: #161a34;
-      background: #bfc7ff;
-      border-color: #bfc7ff;
-    }
-    [hidden] {
-      display: none;
-    }
-    .help {
-      font-size: .9rem;
-      color: #c8cde0;
-    }
-  </style>
+  <meta name="theme-color" content="#f8f7fb">
+  <meta name="description" content="VEMA is a video editor for iPhone. Record with a teleprompter, cut on a layered timeline, add animated captions, and explore beat-synced video templates.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VEMA — Video Editor for iPhone">
+  <meta property="og:description" content="Shoot, cut, caption and publish from the same iPhone studio.">
+  <meta property="og:image" content="https://ankurvema.github.io/FocusApp/vema-site/posters/travel-beat-recap.webp">
+  <link rel="icon" type="image/webp" href="vema-site/icon.webp">
+  <link rel="stylesheet" href="vema-site/site.css">
+  <title>VEMA — Video Editor for iPhone</title>
 </head>
 <body>
-  <main>
-    <p class="brand">VEMA</p>
-    <h1 id="template-name">Video templates</h1>
-    <p id="description">Make a video with your own photos and clips.</p>
-    <div class="actions">
-      <a class="primary" id="open-template" hidden>Open in VEMA</a>
-      <a href="https://apps.apple.com/app/id6476093095">VEMA on the App Store</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./vema-template.html" aria-label="VEMA home">
+        <img src="vema-site/icon.webp" width="36" height="36" alt="">
+        <span>VEMA</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#templates">Templates</a>
+        <a href="#toolkit">All tools</a>
+      </nav>
+      <a class="button button-dark header-download" href="https://apps.apple.com/app/id6476093095">App Store</a>
     </div>
-    <p id="browser-help" class="help" hidden>If Instagram keeps you on this page, open it in Safari and tap Open in VEMA. Template links require an updated version of VEMA.</p>
-  </main>
-  <script type="application/json" id="template-catalog">
-{
-  "travel-beat-recap": "Travel Beat Recap",
-  "just-like-that-2026": "Just Like That · 2026",
-  "season-recap-2026": "2026 Season Recap",
-  "circuit-glow-photos": "Circuit Glow Photos",
-  "product-lock": "Product Lock",
-  "orbit-cuts": "Orbit Cuts",
-  "focus-study": "Focus Study",
-  "time-study": "Time Study",
-  "echo-trails": "Echo Trails",
-  "sideways-redline": "Sideways Redline",
-  "neon-night-run": "Neon Night Run",
-  "rose-drive": "Rose Drive",
-  "emerald-shift": "Emerald Shift",
-  "mountain-title-rise": "Mountain Title Rise",
-  "midnight-lyrics": "Midnight Lyrics",
-  "destination-strips": "Destination Strips",
-  "pile-swing": "Pile & Swing",
-  "left-right": "Left Right",
-  "goat-grid": "GOAT Grid",
-  "prism-cards": "Prism Cards",
-  "projector-pulse": "Projector Pulse",
-  "redline-remap": "Redline Speed Ramp",
-  "beat-speed-ramp": "Beat Ramp",
-  "calendar-recap": "Calendar Recap",
-  "car-cutout-zoom": "Car Cutout Zoom",
-  "double-exposure-lyrics": "Double Exposure Lyrics",
-  "velocity-edit": "Velocity Edit",
-  "speed-ramp": "Speed Ramp",
-  "beat-drop": "Music Beat Drop",
-  "chase-cam": "Chase Cam",
-  "handheld-diary": "Handheld Diary",
-  "fish-eye": "Fish Eye",
-  "photo-dump": "Photo Dump",
-  "year-recap": "Year Recap",
-  "day-in-my-life": "Day In My Life",
-  "vintage-cam": "Vintage Cam",
-  "vhs-tape": "VHS Tape",
-  "glitch-cuts": "Glitch Cuts",
-  "travel-diary": "Travel Diary",
-  "moving-postcards": "Moving Postcards",
-  "location-reveal": "Location Reveal",
-  "grid-montage": "Grid Montage",
-  "grid-flip": "Grid Flip",
-  "grid-edit": "Grid Edit",
-  "strip-collage": "Strip Collage",
-  "event-recap": "Event Recap",
-  "cinematic-short": "Cinematic Short",
-  "glow-up": "Glow Up",
-  "expectation-reality": "Expectation vs Reality",
-  "pov-hook": "POV Hook",
-  "top-5": "Top 5 Countdown",
-  "birthday": "Birthday Wishes",
-  "love-story": "Love Story",
-  "fit-check": "Fit Check",
-  "workout": "Workout Hype",
-  "recipe": "Recipe in 15s",
-  "product-drop": "Product Drop",
-  "flash-sale": "Flash Sale",
-  "memories": "Memories",
-  "zoom-slides": "Zoom Slides",
-  "holiday-cheer": "Holiday Cheer",
-  "pet-diaries": "Pet Diaries",
-  "vlog-intro": "Vlog Intro",
-  "quote-reel": "Quote Reel"
-}
-  </script>
-  <script>
-    const catalog = JSON.parse(document.getElementById("template-catalog").textContent);
-    const templateID = new URLSearchParams(location.search).get("template");
+  </header>
 
-    if (templateID && Object.hasOwn(catalog, templateID)) {
-      const templateName = catalog[templateID];
-      document.title = templateName + " · VEMA";
-      document.getElementById("template-name").textContent = templateName;
-      const openButton = document.getElementById("open-template");
-      openButton.href = "vema://template/" + encodeURIComponent(templateID);
-      openButton.hidden = false;
-      document.getElementById("browser-help").hidden = false;
-    } else if (templateID) {
-      document.getElementById("description").textContent = "This template is unavailable. Browse video templates in VEMA.";
-    }
-  </script>
+  <main id="main">
+    <section id="template-hero" class="wrap template-hero" hidden>
+      <div class="template-focus">
+        <div class="template-focus-copy">
+          <a class="text-link" href="#templates">Browse templates</a>
+          <p class="eyebrow" id="template-category"></p>
+          <h1 id="template-title"></h1>
+          <p class="lede" id="template-summary"></p>
+          <div class="actions">
+            <a class="button button-primary" id="template-open">Open in VEMA</a>
+            <a class="button button-outline" href="https://apps.apple.com/app/id6476093095">Get VEMA for iPhone</a>
+          </div>
+          <p class="fine-print">Template links require a VEMA build with template-link support. If Instagram keeps you here, open the page in Safari and try again.</p>
+        </div>
+        <div class="template-focus-art">
+          <img id="template-image" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section id="home-hero" class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Video editor for iPhone</p>
+        <h1>Your whole edit.<br><span>On iPhone.</span></h1>
+        <p class="lede">Record your first take, cut on a layered timeline, and give every frame your own look. VEMA takes you from camera to final export.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://apps.apple.com/app/id6476093095">Download for iPhone</a>
+          <a class="button button-outline" href="#templates">Explore templates</a>
+        </div>
+        <p class="fine-print">Free to download · Requires iOS 26 or later</p>
+        <p class="fine-print" id="missing-template" role="status" hidden>This template link is unavailable. Browse the template library below.</p>
+      </div>
+      <figure class="hero-art">
+        <div class="device device-back">
+          <img src="vema-site/screens/filters.webp" width="736" height="1600" alt="VEMA cinematic filter picker applied to an aerial autumn scene">
+        </div>
+        <div class="device device-front">
+          <img src="vema-site/screens/timeline.webp" width="736" height="1600" fetchpriority="high" alt="VEMA editor on iPhone with a fireworks video and separate video, text, and audio tracks">
+        </div>
+      </figure>
+    </section>
+
+    <section class="feature-section section-space" id="features" aria-labelledby="features-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="features-heading">See the editor in action.</h2>
+          <p>Explore the tools that take a clip from camera roll to final cut.</p>
+        </div>
+        <div class="feature-tabs" role="tablist" aria-label="Editing tools">
+          <button type="button" id="tab-timeline" role="tab" aria-selected="true" aria-controls="panel-timeline">Timeline</button>
+          <button type="button" id="tab-captions" role="tab" aria-selected="false" aria-controls="panel-captions" tabindex="-1">Captions</button>
+          <button type="button" id="tab-blur" role="tab" aria-selected="false" aria-controls="panel-blur" tabindex="-1">Tracked blur</button>
+          <button type="button" id="tab-filters" role="tab" aria-selected="false" aria-controls="panel-filters" tabindex="-1">Color</button>
+          <button type="button" id="tab-camera" role="tab" aria-selected="false" aria-controls="panel-camera" tabindex="-1">Camera</button>
+          <button type="button" id="tab-sound" role="tab" aria-selected="false" aria-controls="panel-sound" tabindex="-1">Sound</button>
+          <button type="button" id="tab-format" role="tab" aria-selected="false" aria-controls="panel-format" tabindex="-1">Canvas</button>
+        </div>
+        <div class="feature-deck">
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-timeline" id="panel-timeline" tabindex="0">
+            <div class="feature-copy">
+              <h3>Every layer has its place.</h3>
+              <p>Keep footage, audio, titles, stickers, and captions on separate tracks. Zoom in on a cut and adjust each layer where it belongs.</p>
+              <ul>
+                <li>Split, trim, duplicate, and reorder clips.</li>
+                <li>Set transition length and overlap.</li>
+                <li>Animate position, scale, rotation, and opacity with keyframes.</li>
+              </ul>
+            </div>
+            <div class="feature-media timeline-media">
+              <img src="vema-site/screens/timeline.webp" loading="lazy" width="736" height="1600" alt="Multiple colored tracks stacked below a fireworks video in VEMA">
+            </div>
+          </article>
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-captions" id="panel-captions" tabindex="0" hidden>
+            <div class="feature-copy">
+              <h3>Give every word its moment.</h3>
+              <p>Generate captions with word-level timing, then choose a style that fits your video.</p>
+              <ul>
+                <li>Use karaoke reveal, active word, highlight box, or one-word captions.</li>
+                <li>Change timing, line grouping, colors, and placement.</li>
+                <li>Import an SRT file or paste subtitles.</li>
+              </ul>
+            </div>
+            <div class="feature-media captions-media">
+              <img src="vema-site/screens/captions.webp" loading="lazy" width="736" height="1600" alt="Captioned podcast clip with its subtitle controls and caption track visible">
+            </div>
+          </article>
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-blur" id="panel-blur" tabindex="0" hidden>
+            <div class="feature-copy">
+              <h3>Keep the blur on the move.</h3>
+              <p>Track faces automatically or draw a region around an object such as a license plate, screen, or logo.</p>
+              <ul>
+                <li>Choose which faces to blur in a group.</li>
+                <li>Adjust the strength separately for each track.</li>
+                <li>Use a tracked or fixed region.</li>
+              </ul>
+            </div>
+            <div class="feature-media blur-media">
+              <img src="vema-site/screens/blur.webp" loading="lazy" width="736" height="1600" alt="Multiple tracked faces blurred in the VEMA video preview">
+            </div>
+          </article>
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-filters" id="panel-filters" tabindex="0" hidden>
+            <div class="feature-copy">
+              <h3>Find the tone of the shot.</h3>
+              <p>Preview cinematic LUTs on your footage, then fine-tune the grade and layer in texture.</p>
+              <ul>
+                <li>Explore film, vintage, warm, cool, and black-and-white looks.</li>
+                <li>Fine-tune exposure, contrast, saturation, and temperature.</li>
+                <li>Blend light leaks, grain, and other video overlays.</li>
+              </ul>
+            </div>
+            <div class="feature-media filters-media">
+              <img src="vema-site/screens/filters.webp" loading="lazy" width="736" height="1600" alt="Cinematic filter previews below a colorful aerial video">
+            </div>
+          </article>
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-camera" id="panel-camera" tabindex="0" hidden>
+            <div class="feature-copy">
+              <h3>Say it in one take.</h3>
+              <p>Record segments directly into a project and keep your script in view with the built-in teleprompter.</p>
+              <ul>
+                <li>Adjust script scroll speed to match your delivery.</li>
+                <li>Use a countdown to get into position.</li>
+                <li>Switch lenses, set focus, and check your audio level.</li>
+              </ul>
+            </div>
+            <div class="feature-media camera-media">
+              <img src="vema-site/screens/camera.webp" loading="lazy" width="426" height="923" alt="Creator Camera with its teleprompter script over the live preview">
+            </div>
+          </article>
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-sound" id="panel-sound" tabindex="0" hidden>
+            <div class="feature-copy">
+              <h3>Make the cuts land.</h3>
+              <p>Line up a beat drop, record a voiceover, or layer subtle sound effects under the action.</p>
+              <ul>
+                <li>Pick music and sound effects or import your own.</li>
+                <li>Mix clip audio, music, and narration.</li>
+                <li>Set fades, adjust gain, and extract audio.</li>
+              </ul>
+            </div>
+            <div class="feature-media sound-media">
+              <img src="vema-site/screens/sound.webp" loading="lazy" width="736" height="1600" alt="VEMA audio tracks and fade sliders below a breaking ocean wave">
+            </div>
+          </article>
+          <article class="feature-panel" role="tabpanel" aria-labelledby="tab-format" id="panel-format" tabindex="0" hidden>
+            <div class="feature-copy">
+              <h3>Give the same clip a new frame.</h3>
+              <p>Reframe footage for Reels, Shorts, horizontal videos, and other formats without starting the edit over.</p>
+              <ul>
+                <li>Pinch and drag to position the crop.</li>
+                <li>Choose a solid, gradient, or blurred backdrop.</li>
+                <li>Export video, a GIF, an audio file, or a still frame.</li>
+              </ul>
+            </div>
+            <div class="feature-media format-media">
+              <img src="vema-site/screens/format.webp" loading="lazy" width="736" height="1600" alt="Portrait reframe of a flower, with VEMA aspect ratio and backdrop controls">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="template-library section-space" id="templates" aria-labelledby="templates-heading">
+      <div class="wrap">
+        <div class="section-heading library-heading">
+          <div>
+            <h2 id="templates-heading">Start with an edit you love.</h2>
+            <p>Explore beat cuts, photo grids, title reveals, and travel recaps. Use your own clips and refine the layers in VEMA.</p>
+          </div>
+          <span class="catalog-size" id="catalog-size" hidden></span>
+        </div>
+        <div class="template-controls" id="template-controls" hidden>
+          <div class="filter-field">
+            <label for="template-search">Search templates</label>
+            <input id="template-search" type="search" placeholder="Try Grid Flip or travel">
+          </div>
+          <div class="filter-field">
+            <label for="template-filter">Category</label>
+            <select id="template-filter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+        </div>
+        <p id="template-results" class="result-count" aria-live="polite"></p>
+        <ul class="template-grid" id="template-grid"></ul>
+        <button class="button button-light-outline" id="show-all" type="button" hidden>Show all templates</button>
+        <noscript><p>Enable JavaScript to browse the template catalog.</p></noscript>
+      </div>
+    </section>
+
+    <section id="toolkit" class="wrap toolkit section-space" aria-labelledby="toolkit-heading">
+      <div class="section-heading">
+        <h2 id="toolkit-heading">The complete toolkit.</h2>
+        <p>Capture, edit, finish, and organize your videos in one iPhone app.</p>
+      </div>
+      <div class="toolkit-grid">
+        <article>
+          <h3>Camera &amp; teleprompter</h3>
+          <ul>
+            <li>Multi-clip recording with pause, resume, and a hands-free timer</li>
+            <li>Lens selection, zoom, focus, exposure, torch, grids, and audio metering</li>
+            <li>Editable teleprompter script and scroll speed</li>
+            <li>Import from Photos, Files, or the iOS share sheet</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Editing &amp; motion</h3>
+          <ul>
+            <li>Zoomable multi-track timeline and frame-by-frame scrubbing</li>
+            <li>Trim, split, duplicate, reorder, and repeat clips</li>
+            <li>Fades, wipes, zooms, flashes, masks, and cutout transitions</li>
+            <li>Slow motion, speed ramps, reverse, and freeze frames</li>
+            <li>Transform keyframes, easing curves, and motion presets</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Captions &amp; titles</h3>
+          <ul>
+            <li>Automatic captions with timed words, plus SRT import</li>
+            <li>Karaoke reveal, active word, highlight box, and one-word captions</li>
+            <li>Custom type, size, color, layout, timing, and burn-in</li>
+            <li>Animated titles, stickers, GIFs, and photo stickers</li>
+            <li>Text masks, mirror finishes, and brush or Bézier title reveals</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Look &amp; effects</h3>
+          <ul>
+            <li>Cinematic LUTs and manual color controls</li>
+            <li>Film grain, light leaks, glitch, and blended video effects</li>
+            <li>Picture-in-picture overlays with blend modes and opacity</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Cutouts &amp; tracking</h3>
+          <ul>
+            <li>Automatic face blur and tracked or fixed blur areas</li>
+            <li>Subject cutouts, chroma key, and masks</li>
+            <li>Stabilization and Lock On subject framing</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Music &amp; audio</h3>
+          <ul>
+            <li>Music library, sound effects, and audio import</li>
+            <li>Timeline voiceover recording and per-clip mixing</li>
+            <li>Waveforms, beat markers, and fades</li>
+            <li>Audio extraction and audio-only export</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Canvas &amp; export</h3>
+          <ul>
+            <li>Vertical, square, widescreen, and social canvas presets</li>
+            <li>Direct crop and reframe with solid, gradient, or blurred backgrounds</li>
+            <li>MP4 up to 4K, GIF, audio, and single-frame export</li>
+            <li>App Store preview format, Photos sharing, and export history</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Creator tools</h3>
+          <ul>
+            <li>Editable video templates and blank format starters</li>
+            <li>Picture-in-picture and split-screen reaction videos</li>
+            <li>Thumbnail Studio with image, cutout, and text layers</li>
+            <li>Project organization, media library, content calendar, and reminders</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fine-print toolkit-note">Some templates and newer editing tools require an updated VEMA build.</p>
+    </section>
+
+    <section class="download-section" aria-labelledby="download-heading">
+      <div class="wrap download-banner">
+        <div>
+          <h2 id="download-heading">Ready to make your next cut?</h2>
+          <p>Get VEMA on your iPhone and start with your own clips.</p>
+        </div>
+        <a class="button button-primary" href="https://apps.apple.com/app/id6476093095">Download for iPhone</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <a class="brand" href="./vema-template.html" aria-label="VEMA home">
+      <img src="vema-site/icon.webp" width="32" height="32" alt="">
+      <span>VEMA</span>
+    </a>
+    <nav aria-label="Footer navigation">
+      <a href="vema.html">Privacy</a>
+      <a href="vema-terms.html">Terms</a>
+      <a href="https://apps.apple.com/app/id6476093095">App Store</a>
+    </nav>
+  </footer>
+
+  <script type="module" src="vema-site/site.js"></script>
 </body>
 </html>
