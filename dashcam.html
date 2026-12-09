@@ -203,29 +203,30 @@
     <div class="eyebrow">DashCam · Mobile Drive Recorder</div>
     <h1>Privacy Policy</h1>
     <div class="dateline">
-      <span>Effective 16 October 2026</span>
+      <span>Effective 8 December 2026</span>
       <span>Applies to DashCam for iOS</span>
     </div>
   </header>
 
   <p class="lede">
     DashCam records to your phone, not to a server. Your video, your audio and your
-    GPS traces stay in the app's own storage on the device. There are two exceptions.
-    Both are off until you switch them on, and in both cases the data is stored in
-    Apple's iCloud in a form we cannot read.
+    GPS traces stay in the app's own storage on the device. There are three exceptions.
+    All three are off until you switch them on, and in every case the data is stored in
+    Apple's iCloud, in a form we cannot read.
   </p>
 
   <section class="summary">
     <h2>Where each kind of data lives</h2>
     <div class="ledger">
       <div class="ledger-row"><span>Video and audio recordings</span><span class="chip stay">On your phone</span></div>
-      <div class="ledger-row"><span>Parked sentry photos and event videos</span><span class="chip stay">On your phone</span></div>
+      <div class="ledger-row"><span>Parked sentry photos and event videos (a one-frame copy goes to your iCloud only if you turn on Sentry alerts with photos)</span><span class="chip stay">On your phone</span></div>
       <div class="ledger-row"><span>GPS position and speed</span><span class="chip stay">On your phone</span></div>
       <div class="ledger-row"><span>Accelerometer / impact data</span><span class="chip stay">On your phone</span></div>
       <div class="ledger-row"><span>Driver monitoring face data</span><span class="chip stay">On your phone</span></div>
       <div class="ledger-row"><span>Diagnostic logs</span><span class="chip stay">On your phone</span></div>
       <div class="ledger-row"><span>Impact records, if you enable iCloud backup</span><span class="chip leave">Your iCloud</span></div>
       <div class="ledger-row"><span>Twenty seconds of video around an impact, if you enable iCloud backup</span><span class="chip leave">Your iCloud</span></div>
+      <div class="ledger-row"><span>A Sentry alert to your other iPhone (time, person or impact, position), and with DashCam Pro a photo of the event, if you turn on Sentry alerts</span><span class="chip leave">Your iCloud</span></div>
       <div class="ledger-row"><span>Your position while you share Live Location, encrypted</span><span class="chip leave">iCloud, readable only with your group code</span></div>
       <div class="ledger-row"><span>Anonymous usage analytics</span><span class="chip leave">Our analytics provider</span></div>
     </div>
@@ -235,7 +236,7 @@
 
   <section>
     <div class="sec-head"><h2>Video, audio and photos</h2><span class="chip stay">On your phone</span></div>
-    <p>When parked Sentry person detection is enabled, camera frames are analyzed on your device to detect whether a person is present. This does not identify people. A confirmed detection starts a 30-second video saved in the app’s local gallery. Recognition results are discarded; parking event times and footage stay on your phone.</p>
+    <p>When parked Sentry person detection is enabled, camera frames are analyzed on your device to detect whether a person is present. This does not identify people. A confirmed detection starts a 30-second video saved in the app’s local gallery. Recognition results are discarded; parking event times and footage stay on your phone. The one exception is the Sentry alerts feature below, which, only if you turn it on, saves a single photo of the event to your own iCloud.</p>
     <p>
       Recordings are written to DashCam's private storage area on your device. They are
       not uploaded, not shared and not visible to us. Loop recording deletes the oldest
@@ -322,6 +323,50 @@
       prepared but not yet sent. To remove records already saved, you
       can delete DashCam's data from your iCloud account in iOS Settings under your name,
       then iCloud.
+    </p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Sentry alerts to your other iPhone</h2><span class="chip leave">Your iCloud</span></div>
+    <p>
+      This feature is <strong>off until you turn it on</strong> in Settings, under Sentry. It
+      lets the iPhone in your car alert your other iPhone when parked Sentry records a person
+      or an impact. It works only between iPhones signed in to the <strong>same iCloud
+      account</strong>, and it does not notify anyone else.
+    </p>
+    <p>
+      When the switch on the phone in the car is on and Sentry records an event, that phone saves a
+      small alert to <strong>your own private iCloud database</strong>. It contains the time,
+      whether it was a person or an impact, and the phone's position if it has one. Position and
+      type are encrypted fields. A random identifier for the phone, which is not tied to you, and
+      the time are stored without that extra encryption because iCloud needs them to deliver and
+      order alerts; they are still inside your private database. Each new alert replaces the
+      previous one from that phone. The notification itself says only &ldquo;Motion detected at
+      your car&rdquo;; Apple's push notification service delivers it, and it carries no photo and
+      no position.
+    </p>
+    <p>
+      With <strong>DashCam Pro</strong>, and while the &ldquo;Include a photo of the event&rdquo;
+      switch is on, the phone in the car also saves <strong>one photo</strong>: a single reduced-size
+      frame from its camera at that moment, not a video and not a live view. It goes to the same
+      private iCloud database and is shown only on your own iPhones, in a feed on your other phone.
+      A photo can show people or places near your car. The most recent twenty are kept; older ones
+      are deleted automatically. Settings, under Sentry, has a button to delete every photo the
+      phone has uploaded, and turning the photo switch off stops any more. The 30-second event video
+      stays on the phone in the car and is never uploaded by this feature.
+    </p>
+    <p>
+      Alerts and photos count against your iCloud storage allowance, not ours, and
+      <strong>we cannot see them</strong>: Apple's design means the developer of an app cannot read
+      the private data of its users. Photos are encrypted by iCloud. If your iCloud storage is full,
+      or the phone in the car has no connection at that moment, no alert is sent and none is kept
+      to send later. iOS can also delay or skip a notification, so do not rely on this feature alone.
+    </p>
+    <p>
+      The only thing about this feature sent to our analytics is a count, for example that an alert
+      was sent or opened. No position, photo, identifier or record name is included. To remove what
+      has already been saved, use the delete button above or delete DashCam's data from your iCloud
+      account in iOS Settings under your name, then iCloud.
     </p>
   </section>
 
