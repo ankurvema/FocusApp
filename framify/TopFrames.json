@@ -9679,6 +9679,611 @@
           "saves": 19
         }
       ]
+    },
+    "2026-12-13": {
+      "window": "2026-12-13/2026-12-19",
+      "frames": [
+        {
+          "id": "Christmas-30",
+          "users": 294,
+          "save_users": 84,
+          "saves": 134
+        },
+        {
+          "id": "Christmas-7",
+          "users": 293,
+          "save_users": 65,
+          "saves": 108
+        },
+        {
+          "id": "Christmas-31",
+          "users": 287,
+          "save_users": 65,
+          "saves": 119
+        },
+        {
+          "id": "Christmas-54",
+          "users": 278,
+          "save_users": 78,
+          "saves": 114
+        },
+        {
+          "id": "Christmas-39",
+          "users": 223,
+          "save_users": 69,
+          "saves": 99
+        },
+        {
+          "id": "Christmas-55",
+          "users": 219,
+          "save_users": 60,
+          "saves": 95
+        },
+        {
+          "id": "Christmas-26",
+          "users": 211,
+          "save_users": 58,
+          "saves": 137
+        },
+        {
+          "id": "Christmas-14",
+          "users": 177,
+          "save_users": 41,
+          "saves": 64
+        },
+        {
+          "id": "Christmas-38",
+          "users": 172,
+          "save_users": 24,
+          "saves": 40
+        },
+        {
+          "id": "Christmas-32",
+          "users": 162,
+          "save_users": 36,
+          "saves": 51
+        },
+        {
+          "id": "Christmas-16",
+          "users": 161,
+          "save_users": 29,
+          "saves": 61
+        },
+        {
+          "id": "Christmas-10",
+          "users": 159,
+          "save_users": 25,
+          "saves": 28
+        },
+        {
+          "id": "Christmas-8",
+          "users": 134,
+          "save_users": 29,
+          "saves": 54
+        },
+        {
+          "id": "Christmas-15",
+          "users": 102,
+          "save_users": 15,
+          "saves": 23
+        },
+        {
+          "id": "Christmas-27",
+          "users": 102,
+          "save_users": 12,
+          "saves": 13
+        },
+        {
+          "id": "Christmas-28",
+          "users": 101,
+          "save_users": 23,
+          "saves": 35
+        },
+        {
+          "id": "Christmas-20",
+          "users": 101,
+          "save_users": 14,
+          "saves": 30
+        },
+        {
+          "id": "Christmas-58",
+          "users": 100,
+          "save_users": 20,
+          "saves": 35
+        },
+        {
+          "id": "Christmas-37",
+          "users": 95,
+          "save_users": 15,
+          "saves": 21
+        },
+        {
+          "id": "Christmas-41",
+          "users": 93,
+          "save_users": 8,
+          "saves": 9
+        },
+        {
+          "id": "Christmas-23",
+          "users": 91,
+          "save_users": 15,
+          "saves": 20
+        },
+        {
+          "id": "Christmas-29",
+          "users": 91,
+          "save_users": 10,
+          "saves": 16
+        },
+        {
+          "id": "Christmas-56",
+          "users": 90,
+          "save_users": 11,
+          "saves": 14
+        },
+        {
+          "id": "Christmas-19",
+          "users": 90,
+          "save_users": 9,
+          "saves": 11
+        },
+        {
+          "id": "Christmas-40",
+          "users": 90,
+          "save_users": 6,
+          "saves": 8
+        },
+        {
+          "id": "Christmas-1",
+          "users": 89,
+          "save_users": 26,
+          "saves": 54
+        },
+        {
+          "id": "Christmas-25",
+          "users": 88,
+          "save_users": 15,
+          "saves": 19
+        },
+        {
+          "id": "Christmas-6",
+          "users": 86,
+          "save_users": 27,
+          "saves": 55
+        },
+        {
+          "id": "Christmas-22",
+          "users": 84,
+          "save_users": 13,
+          "saves": 16
+        },
+        {
+          "id": "Christmas-17",
+          "users": 83,
+          "save_users": 17,
+          "saves": 27
+        },
+        {
+          "id": "Christmas-13",
+          "users": 83,
+          "save_users": 13,
+          "saves": 15
+        },
+        {
+          "id": "Christmas-24",
+          "users": 83,
+          "save_users": 13,
+          "saves": 20
+        },
+        {
+          "id": "Christmas-12",
+          "users": 82,
+          "save_users": 16,
+          "saves": 21
+        },
+        {
+          "id": "Christmas-73",
+          "users": 82,
+          "save_users": 11,
+          "saves": 13
+        },
+        {
+          "id": "Christmas-64",
+          "users": 81,
+          "save_users": 6,
+          "saves": 6
+        },
+        {
+          "id": "Christmas-34",
+          "users": 81,
+          "save_users": 4,
+          "saves": 4
+        },
+        {
+          "id": "Christmas-78",
+          "users": 80,
+          "save_users": 12,
+          "saves": 16
+        },
+        {
+          "id": "Christmas-45",
+          "users": 80,
+          "save_users": 10,
+          "saves": 10
+        },
+        {
+          "id": "Christmas-63",
+          "users": 80,
+          "save_users": 7,
+          "saves": 14
+        },
+        {
+          "id": "Christmas-33",
+          "users": 80,
+          "save_users": 5,
+          "saves": 5
+        },
+        {
+          "id": "Christmas-89",
+          "users": 79,
+          "save_users": 16,
+          "saves": 24
+        },
+        {
+          "id": "Christmas-21",
+          "users": 79,
+          "save_users": 8,
+          "saves": 8
+        },
+        {
+          "id": "Christmas-18",
+          "users": 78,
+          "save_users": 7,
+          "saves": 7
+        },
+        {
+          "id": "Christmas-85",
+          "users": 76,
+          "save_users": 11,
+          "saves": 11
+        },
+        {
+          "id": "Christmas-42",
+          "users": 76,
+          "save_users": 5,
+          "saves": 7
+        },
+        {
+          "id": "Christmas-53",
+          "users": 76,
+          "save_users": 1,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-81",
+          "users": 75,
+          "save_users": 12,
+          "saves": 21
+        },
+        {
+          "id": "Christmas-48",
+          "users": 75,
+          "save_users": 6,
+          "saves": 9
+        },
+        {
+          "id": "Christmas-35",
+          "users": 73,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-47",
+          "users": 73,
+          "save_users": 2,
+          "saves": 4
+        },
+        {
+          "id": "Christmas-11",
+          "users": 72,
+          "save_users": 10,
+          "saves": 11
+        },
+        {
+          "id": "Christmas-66",
+          "users": 71,
+          "save_users": 6,
+          "saves": 9
+        },
+        {
+          "id": "Christmas-65",
+          "users": 71,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "Christmas-69",
+          "users": 71,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-88",
+          "users": 70,
+          "save_users": 6,
+          "saves": 7
+        },
+        {
+          "id": "Christmas-90",
+          "users": 70,
+          "save_users": 5,
+          "saves": 7
+        },
+        {
+          "id": "Christmas-70",
+          "users": 70,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "Christmas-43",
+          "users": 70,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-57",
+          "users": 70,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-80",
+          "users": 69,
+          "save_users": 11,
+          "saves": 13
+        },
+        {
+          "id": "Christmas-46",
+          "users": 69,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "Christmas-62",
+          "users": 68,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-51",
+          "users": 68,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-44",
+          "users": 66,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-36",
+          "users": 66,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-83",
+          "users": 65,
+          "save_users": 13,
+          "saves": 14
+        },
+        {
+          "id": "Christmas-5",
+          "users": 65,
+          "save_users": 6,
+          "saves": 9
+        },
+        {
+          "id": "Christmas-60",
+          "users": 65,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-61",
+          "users": 65,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-67",
+          "users": 65,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-59",
+          "users": 64,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-52",
+          "users": 64,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-86",
+          "users": 63,
+          "save_users": 4,
+          "saves": 5
+        },
+        {
+          "id": "Christmas-84",
+          "users": 63,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "Christmas-3",
+          "users": 62,
+          "save_users": 17,
+          "saves": 22
+        },
+        {
+          "id": "Christmas-50",
+          "users": 62,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-9",
+          "users": 61,
+          "save_users": 9,
+          "saves": 16
+        },
+        {
+          "id": "Christmas-68",
+          "users": 60,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-4",
+          "users": 59,
+          "save_users": 20,
+          "saves": 26
+        },
+        {
+          "id": "Christmas-49",
+          "users": 59,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-71",
+          "users": 59,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-91",
+          "users": 57,
+          "save_users": 4,
+          "saves": 5
+        },
+        {
+          "id": "Christmas-82",
+          "users": 57,
+          "save_users": 3,
+          "saves": 3
+        },
+        {
+          "id": "Christmas-87",
+          "users": 57,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-72",
+          "users": 54,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-75",
+          "users": 53,
+          "save_users": 2,
+          "saves": 2
+        },
+        {
+          "id": "Christmas-77",
+          "users": 53,
+          "save_users": 1,
+          "saves": 1
+        },
+        {
+          "id": "Christmas-74",
+          "users": 53,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-2",
+          "users": 51,
+          "save_users": 7,
+          "saves": 10
+        },
+        {
+          "id": "Christmas-76",
+          "users": 49,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Christmas-79",
+          "users": 48,
+          "save_users": 0,
+          "saves": 0
+        },
+        {
+          "id": "Winters-1",
+          "users": 47,
+          "save_users": 12,
+          "saves": 14
+        },
+        {
+          "id": "Rose-Day-1",
+          "users": 46,
+          "save_users": 10,
+          "saves": 12
+        },
+        {
+          "id": "Autumn-17",
+          "users": 37,
+          "save_users": 1,
+          "saves": 3
+        },
+        {
+          "id": "Autumn-2",
+          "users": 27,
+          "save_users": 3,
+          "saves": 5
+        },
+        {
+          "id": "Halloween-Trending-46",
+          "users": 26,
+          "save_users": 3,
+          "saves": 7
+        },
+        {
+          "id": "Trending-1",
+          "users": 26,
+          "save_users": 3,
+          "saves": 4
+        },
+        {
+          "id": "Metal-1",
+          "users": 25,
+          "save_users": 7,
+          "saves": 24
+        },
+        {
+          "id": "Birthday-8",
+          "users": 24,
+          "save_users": 8,
+          "saves": 11
+        },
+        {
+          "id": "Winters-53",
+          "users": 23,
+          "save_users": 7,
+          "saves": 9
+        }
+      ]
     }
   },
   "months": {
@@ -10424,37 +11029,91 @@
     }
   },
   "overall": {
-    "window": "2026-08-23/2026-12-12",
+    "window": "2026-08-23/2026-12-19",
     "frames": [
       {
         "id": "Autumn-17",
-        "users": 1150,
-        "save_users": 187,
-        "saves": 271
+        "users": 1187,
+        "save_users": 188,
+        "saves": 274
       },
       {
         "id": "Rose-Day-1",
-        "users": 984,
-        "save_users": 260,
-        "saves": 393
+        "users": 1030,
+        "save_users": 270,
+        "saves": 405
       },
       {
         "id": "Trending-1",
-        "users": 921,
-        "save_users": 205,
-        "saves": 296
+        "users": 947,
+        "save_users": 208,
+        "saves": 300
       },
       {
         "id": "Autumn-2",
-        "users": 877,
-        "save_users": 209,
-        "saves": 320
+        "users": 904,
+        "save_users": 212,
+        "saves": 325
+      },
+      {
+        "id": "Christmas-30",
+        "users": 754,
+        "save_users": 214,
+        "saves": 358
+      },
+      {
+        "id": "Christmas-31",
+        "users": 752,
+        "save_users": 171,
+        "saves": 278
+      },
+      {
+        "id": "Christmas-7",
+        "users": 739,
+        "save_users": 170,
+        "saves": 295
       },
       {
         "id": "Halloween-18",
         "users": 714,
         "save_users": 166,
         "saves": 278
+      },
+      {
+        "id": "Christmas-54",
+        "users": 618,
+        "save_users": 175,
+        "saves": 307
+      },
+      {
+        "id": "Christmas-8",
+        "users": 595,
+        "save_users": 127,
+        "saves": 196
+      },
+      {
+        "id": "Christmas-39",
+        "users": 551,
+        "save_users": 153,
+        "saves": 221
+      },
+      {
+        "id": "Christmas-26",
+        "users": 536,
+        "save_users": 157,
+        "saves": 309
+      },
+      {
+        "id": "Christmas-14",
+        "users": 524,
+        "save_users": 120,
+        "saves": 182
+      },
+      {
+        "id": "Winters-1",
+        "users": 505,
+        "save_users": 95,
+        "saves": 165
       },
       {
         "id": "Autumn-18",
@@ -10464,51 +11123,33 @@
       },
       {
         "id": "Halloween-Trending-46",
-        "users": 472,
-        "save_users": 79,
-        "saves": 109
-      },
-      {
-        "id": "Christmas-31",
-        "users": 465,
-        "save_users": 106,
-        "saves": 159
-      },
-      {
-        "id": "Christmas-8",
-        "users": 461,
-        "save_users": 98,
-        "saves": 142
-      },
-      {
-        "id": "Christmas-30",
-        "users": 460,
-        "save_users": 130,
-        "saves": 224
-      },
-      {
-        "id": "Winters-1",
-        "users": 458,
-        "save_users": 83,
-        "saves": 151
+        "users": 498,
+        "save_users": 82,
+        "saves": 116
       },
       {
         "id": "Birthday-8",
-        "users": 456,
-        "save_users": 156,
-        "saves": 259
+        "users": 480,
+        "save_users": 164,
+        "saves": 270
       },
       {
-        "id": "Christmas-7",
-        "users": 446,
-        "save_users": 105,
-        "saves": 187
+        "id": "Christmas-55",
+        "users": 469,
+        "save_users": 117,
+        "saves": 205
       },
       {
         "id": "Chocolate-Day-1",
         "users": 422,
         "save_users": 58,
         "saves": 113
+      },
+      {
+        "id": "Christmas-38",
+        "users": 399,
+        "save_users": 55,
+        "saves": 107
       },
       {
         "id": "Gold-Diamonds-1",
@@ -10523,16 +11164,40 @@
         "saves": 160
       },
       {
+        "id": "Christmas-10",
+        "users": 385,
+        "save_users": 67,
+        "saves": 80
+      },
+      {
+        "id": "Christmas-16",
+        "users": 380,
+        "save_users": 77,
+        "saves": 125
+      },
+      {
+        "id": "Christmas-32",
+        "users": 371,
+        "save_users": 66,
+        "saves": 92
+      },
+      {
+        "id": "Christmas-1",
+        "users": 366,
+        "save_users": 78,
+        "saves": 113
+      },
+      {
+        "id": "Metal-1",
+        "users": 363,
+        "save_users": 131,
+        "saves": 254
+      },
+      {
         "id": "Halloween-Trending-47",
         "users": 349,
         "save_users": 40,
         "saves": 67
-      },
-      {
-        "id": "Christmas-14",
-        "users": 347,
-        "save_users": 79,
-        "saves": 118
       },
       {
         "id": "Autumn-20",
@@ -10541,100 +11206,40 @@
         "saves": 126
       },
       {
-        "id": "Christmas-54",
-        "users": 340,
-        "save_users": 97,
-        "saves": 193
-      },
-      {
         "id": "Halloween-Trending-56",
         "users": 339,
         "save_users": 92,
         "saves": 137
-      },
-      {
-        "id": "Trending-2",
-        "users": 339,
-        "save_users": 77,
-        "saves": 156
-      },
-      {
-        "id": "Metal-1",
-        "users": 338,
-        "save_users": 124,
-        "saves": 230
-      },
-      {
-        "id": "Autumn-16",
-        "users": 335,
-        "save_users": 77,
-        "saves": 127
-      },
-      {
-        "id": "Birthday-59",
-        "users": 332,
-        "save_users": 112,
-        "saves": 163
-      },
-      {
-        "id": "Halloween-Trending-51",
-        "users": 329,
-        "save_users": 110,
-        "saves": 165
-      },
-      {
-        "id": "Christmas-39",
-        "users": 328,
-        "save_users": 84,
-        "saves": 122
-      },
-      {
-        "id": "Christmas-26",
-        "users": 325,
-        "save_users": 99,
-        "saves": 172
-      },
-      {
-        "id": "Autumn-43",
-        "users": 320,
-        "save_users": 96,
-        "saves": 149
-      },
-      {
-        "id": "Autumn-3",
-        "users": 312,
-        "save_users": 38,
-        "saves": 47
       }
     ]
   },
   "current": {
-    "week": "2026-12-06",
+    "week": "2026-12-13",
     "trending": [
-      "Christmas-31",
-      "Christmas-7",
+      "Christmas-54",
       "Christmas-30",
+      "Christmas-7",
+      "Christmas-31",
       "Christmas-55",
       "Christmas-39",
-      "Christmas-54",
       "Christmas-26",
-      "Christmas-14",
       "Christmas-38",
+      "Christmas-32",
       "Christmas-16",
       "Christmas-10",
-      "Christmas-32"
+      "Christmas-14"
     ],
     "last7": [
-      "Christmas-31",
-      "Christmas-7",
       "Christmas-30",
+      "Christmas-7",
+      "Christmas-31",
       "Christmas-54",
       "Christmas-55",
       "Christmas-39",
       "Christmas-26",
       "Christmas-14",
-      "Christmas-8",
-      "Christmas-38"
+      "Christmas-32",
+      "Christmas-16"
     ],
     "month": [
       "Autumn-17",
@@ -10673,33 +11278,33 @@
       "Rose-Day-1",
       "Trending-1",
       "Autumn-2",
-      "Halloween-18",
-      "Autumn-18",
-      "Halloween-Trending-46",
-      "Christmas-31",
-      "Christmas-8",
       "Christmas-30",
-      "Winters-1",
-      "Birthday-8",
+      "Christmas-31",
       "Christmas-7",
-      "Chocolate-Day-1",
-      "Gold-Diamonds-1",
-      "Golden-1",
-      "Halloween-Trending-47",
-      "Christmas-14",
-      "Autumn-20",
+      "Halloween-18",
       "Christmas-54",
-      "Halloween-Trending-56",
-      "Trending-2",
-      "Metal-1",
-      "Autumn-16",
-      "Birthday-59",
-      "Halloween-Trending-51",
+      "Christmas-8",
       "Christmas-39",
       "Christmas-26",
-      "Autumn-43",
-      "Autumn-3"
+      "Christmas-14",
+      "Winters-1",
+      "Autumn-18",
+      "Halloween-Trending-46",
+      "Birthday-8",
+      "Christmas-55",
+      "Chocolate-Day-1",
+      "Christmas-38",
+      "Gold-Diamonds-1",
+      "Golden-1",
+      "Christmas-10",
+      "Christmas-16",
+      "Christmas-32",
+      "Christmas-1",
+      "Metal-1",
+      "Halloween-Trending-47",
+      "Autumn-20",
+      "Halloween-Trending-56"
     ]
   },
-  "generated": "2026-12-14"
+  "generated": "2026-12-21"
 }
