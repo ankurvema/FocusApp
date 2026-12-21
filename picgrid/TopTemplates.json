@@ -5450,9 +5450,9 @@
       "frames": [
         {
           "id": "SimpleCollage_1.png",
-          "users": 409,
-          "save_users": 213,
-          "saves": 579
+          "users": 410,
+          "save_users": 214,
+          "saves": 580
         },
         {
           "id": "SimpleCollage_2.png",
@@ -5468,9 +5468,9 @@
         },
         {
           "id": "SimpleCollage_6.png",
-          "users": 110,
-          "save_users": 34,
-          "saves": 39
+          "users": 111,
+          "save_users": 35,
+          "saves": 45
         },
         {
           "id": "SimpleCollage_138.jpg",
@@ -5486,7 +5486,7 @@
         },
         {
           "id": "SimpleCollage_3.png",
-          "users": 61,
+          "users": 62,
           "save_users": 25,
           "saves": 44
         },
@@ -5558,9 +5558,9 @@
         },
         {
           "id": "SimpleCollage_136.jpg",
-          "users": 42,
-          "save_users": 11,
-          "saves": 19
+          "users": 43,
+          "save_users": 12,
+          "saves": 20
         },
         {
           "id": "AutumnCollageThumbs_2.jpeg",
@@ -6701,5 +6701,5 @@
       "FilmFrame_5_Thumb.jpg"
     ]
   },
-  "generated": "2026-12-20"
+  "generated": "2026-12-21"
 }
