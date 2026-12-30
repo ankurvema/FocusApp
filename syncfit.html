@@ -49,26 +49,37 @@
 </head>
 <body>
   <h1>SyncFit <span>Privacy Policy</span></h1>
-  <p class="updated">Last updated: September 26, 2026</p>
+  <p class="updated">Last updated: December 29, 2026</p>
 
-  <p>This page explains what information the SyncFit app handles, how it is used, and the choices you have. By using the app you agree to the practices described here. SyncFit exists to move your own Fitbit data into Apple Health on your own device. It has no servers of its own, no account to create, and no analytics.</p>
+  <p>This page explains what information the SyncFit app handles, how it is used, and the choices you have. By using the app you agree to the practices described here. SyncFit exists to copy your own Fitbit and Pixel Watch data from Google Health into Apple Health on your own device. It has no servers of its own, no account to create, and no analytics.</p>
 
   <h2>What SyncFit Does</h2>
-  <p>SyncFit connects to your Fitbit account with your permission, downloads the health and activity data you have chosen to sync, and writes it into Apple Health on your iPhone. The transfer runs directly between your device, Fitbit's servers and Apple Health. Your health data is never sent to us and never passes through any server we operate.</p>
+  <p>SyncFit connects to your Google Health account with your permission, reads the health and activity data you have chosen to sync, and writes it into Apple Health on your iPhone. The transfer runs directly between your device, Google's servers and Apple Health. Your health data is never sent to us and never passes through any server we operate.</p>
 
-  <h2>Connecting Your Fitbit Account</h2>
-  <p>When you tap Connect, SyncFit opens Fitbit's own sign-in page in a secure system browser window. You enter your Fitbit credentials on Fitbit's site, not in the app — SyncFit never sees or stores your Fitbit username or password. Fitbit then gives the app an access token, which is stored in your device's Keychain and used only to request the data you selected. You can disconnect at any time from Settings, which deletes the stored token from your device. You can also revoke SyncFit's access from your Fitbit account settings at any time.</p>
+  <h2>Connecting Your Google Account</h2>
+  <p>When you tap Connect, SyncFit opens Google's own sign-in page in a secure system browser window. You enter your credentials on Google's page, not in the app, so SyncFit never sees or stores your Google password. Google then gives the app an access token, which is stored in your device's Keychain. You can disconnect at any time from Settings, which deletes the token from your device. You can also remove SyncFit's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Google Data SyncFit Accesses</h2>
+  <p>SyncFit asks for read-only access. It never changes or deletes anything in your Google account.</p>
+  <ul>
+    <li><strong>Activity and fitness:</strong> steps, distance, floors, energy burned, workouts and cardio fitness, to copy them into Apple Health.</li>
+    <li><strong>Health metrics and measurements:</strong> heart rate, resting heart rate, blood oxygen, respiratory rate, weight and body fat, to copy them into Apple Health.</li>
+    <li><strong>Sleep:</strong> sleep sessions and stages, to copy them into Apple Health.</li>
+    <li><strong>Nutrition:</strong> water and food energy, to copy them into Apple Health.</li>
+  </ul>
+  <p>We do not sell this data, use it for advertising, use it to train AI models, or share it with anyone. No person at our end can read it, because it never leaves your device except to travel from Google to your phone.</p>
+  <p>The use of information received from Google Health API will adhere to the <a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">Google Health API Developer and User Data Policy</a>, including the Limited Use requirements.</p>
 
   <h2>Health Data</h2>
-  <p>Depending on which metrics you enable, SyncFit may request the following from Fitbit and write it to Apple Health: steps, distance, floors climbed, active and resting energy, workouts, heart rate and resting heart rate, blood oxygen, respiratory rate, cardio fitness (VO₂ max), sleep stages, body weight, body fat percentage, body mass index, lean body mass, water intake and dietary energy. Only the metrics you switch on are requested.</p>
+  <p>Depending on which metrics you enable, SyncFit may read the following from Google Health and write it to Apple Health: steps, distance, floors climbed, active and resting energy, workouts, heart rate and resting heart rate, blood oxygen, respiratory rate, cardio fitness (VO₂ max), sleep stages, body weight, body fat percentage, body mass index, lean body mass, water intake and dietary energy. Only the metrics you switch on are requested.</p>
   <p>This data is written into Apple Health, which stores it on your device under Apple's own protection. SyncFit requests <strong>write-only</strong> access to Apple Health. It does not request permission to read your existing Health data, and it cannot see health information recorded by your Apple Watch, by other apps, or by you.</p>
   <p>You control every metric individually inside the app, and you can change or revoke SyncFit's Health permissions at any time in the iOS Settings app under Privacy &amp; Security → Health → SyncFit.</p>
 
   <h2>Information Stored on Your Device</h2>
-  <p>SyncFit stores your Fitbit access token in the Keychain, and your preferences — which metrics are enabled, your sync window, whether background sync is on, and a short history of recent sync attempts — in the app's private storage. None of this is uploaded anywhere. Deleting the app removes it from your device.</p>
+  <p>SyncFit stores your Google access token in the Keychain, and your preferences — which metrics are enabled, your sync window, whether background sync is on, and a short history of recent sync attempts — in the app's private storage. None of this is uploaded anywhere. Deleting the app removes it from your device.</p>
 
   <h2>Background Sync</h2>
-  <p>If you subscribe to SyncFit Pro or buy Lifetime access, the app can sync in the background. iOS decides when to run these background refreshes. Each run does the same thing a manual sync does: fetch from Fitbit, write to Apple Health. Nothing additional is collected, and background sync can be turned off in Settings.</p>
+  <p>If you subscribe to SyncFit Pro or buy Lifetime access, the app can sync in the background. iOS decides when to run these background refreshes. Each run does the same thing a manual sync does: read from Google Health, write to Apple Health. Nothing additional is collected, and background sync can be turned off in Settings.</p>
 
   <h2>Notifications</h2>
   <p>If you allow notifications, SyncFit schedules alerts on your device to tell you when a background sync finished or needs your attention. These notifications are created and delivered locally by your device. No notification content is sent through any server of ours.</p>
@@ -83,22 +94,22 @@
   <p>We do not operate servers that collect your information. If you email us for support, we receive whatever you choose to include in that email, and we use it only to answer you. The support form in the app pre-fills your app version, iOS version and device model so we can help; you can delete any of that before sending.</p>
 
   <h2>Third Parties</h2>
-  <p>The only third parties involved are Fitbit (Google), whose API provides your data and whose privacy policy governs the data held in your Fitbit account, and Apple, which provides Apple Health and In-App Purchases. We encourage you to review their policies for how they handle your information.</p>
+  <p>The only third parties involved are Google, which provides your data and whose privacy policy governs the data held in your Google account, and Apple, which provides Apple Health and In-App Purchases. We encourage you to review their policies for how they handle your information.</p>
 
   <h2>Security</h2>
-  <p>Your Fitbit token is stored in the iOS Keychain. Your health data is stored by Apple Health in its own protected database. All network requests to Fitbit use HTTPS. No method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+  <p>Your Google token is stored in the iOS Keychain. Your health data is stored by Apple Health in its own protected database. All network requests to Google use HTTPS. No method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
 
   <h2>Medical Disclaimer</h2>
-  <p>SyncFit is a data transfer tool and is not a medical device. The data it copies is produced by your Fitbit device and may be inaccurate or incomplete. Do not rely on it for medical decisions, and always consult a qualified healthcare provider about your health.</p>
+  <p>SyncFit is a data transfer tool and is not a medical device. The data it copies is produced by your Fitbit or Pixel Watch and may be inaccurate or incomplete. Do not rely on it for medical decisions, and always consult a qualified healthcare provider about your health.</p>
 
   <h2>Children's Privacy</h2>
-  <p>SyncFit is intended for adults with their own Fitbit account. The app is not directed at children under 13 and we do not knowingly collect personal information from children under 13.</p>
+  <p>SyncFit is intended for adults with their own Google Health account. The app is not directed at children under 13 and we do not knowingly collect personal information from children under 13.</p>
 
   <h2>Your Choices</h2>
   <ul>
     <li>You can turn any individual metric on or off in the app.</li>
-    <li>You can disconnect your Fitbit account from Settings, which deletes the stored token.</li>
-    <li>You can revoke SyncFit's access from your Fitbit account settings.</li>
+    <li>You can disconnect your Google account from Settings, which deletes the stored token.</li>
+    <li>You can remove SyncFit's access from your Google Account permissions page.</li>
     <li>You can change or remove Apple Health permissions in the iOS Settings app.</li>
     <li>You can delete data SyncFit wrote to Apple Health from inside the Health app.</li>
     <li>Deleting the app removes all of its local data from your device.</li>
